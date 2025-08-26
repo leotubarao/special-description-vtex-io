@@ -1,1 +1,11 @@
-{}
+{
+  "special-description": {
+    "component": "SDDummy"
+  },
+  "special-description.container": {
+    "component": "SDContainer"
+  },
+  "special-description.template": {
+    "component": "SDTemplate"
+  }
+}
