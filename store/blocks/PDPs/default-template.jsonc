@@ -1,0 +1,52 @@
+{
+  "special-description.template#template-example": {
+    "title": "Premium Template Example",
+    "props": {
+      "componentType": "default",
+      "bannerHero": [
+        {
+          "__editorItemTitle": "Banner Hero Principal",
+          "picture": {
+            "src": "https://ltcommerce.vtexassets.com/assets/vtex.file-manager-graphql/images/df3974cf-f070-4e56-a8af-17a2177f24c6___17738db238290a79a84b9e82c7a54cd1.jpg",
+            "alt": "Image Alt",
+            "fullWidth": true
+          }
+        }
+      ],
+      "article": [
+        {
+          "__editorItemTitle": "Artigo 01",
+          "picture": {
+            "src": "https://ltcommerce.vtexassets.com/assets/vtex.file-manager-graphql/images/f0483376-c854-47ca-830f-59617697a0b5___f94e4007c60f33feef3d678029e71a45.jpg",
+            "alt": "Image Alt",
+            "fullWidth": true
+          },
+          "spaceTop": true,
+          "title": "Loren ipsum dolor sit amet",
+          "description": "Loren ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+        },
+        {
+          "__editorItemTitle": "Artigo 02",
+          "picture": {
+            "src": "https://ltcommerce.vtexassets.com/assets/vtex.file-manager-graphql/images/f613f1e3-c6ca-4081-b6a8-ae2fbd171f74___e635dbcab3774690bad3a7347d49af74.jpg",
+            "alt": "Image Alt",
+            "fullWidth": true
+          },
+          "reverse": true,
+          "title": "Loren ipsum dolor sit amet",
+          "description": "Loren ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+        },
+        {
+          "__editorItemTitle": "Artigo 03",
+          "picture": {
+            "src": "https://ltcommerce.vtexassets.com/assets/vtex.file-manager-graphql/images/e8f402dd-a755-4929-a193-34338e8acd80___a1cd45091e010a1f51031edfded7d96b.jpg",
+            "alt": "Image Alt",
+            "fullWidth": true
+          },
+          "title": "Loren ipsum dolor sit amet",
+          "description": "Loren ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+        }
+      ]
+    }
+  }
+}

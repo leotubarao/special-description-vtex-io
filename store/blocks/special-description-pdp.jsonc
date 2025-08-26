@@ -1,0 +1,14 @@
+/* On product, insert into "Special Description" field the structure below:
+ *
+ * {
+ *   "renderBlockPdp": "TemplateExampleName"
+ * }
+ *
+ */
+{
+  "special-description.container#generic": {
+    "props": {
+      "TemplateExampleName": "special-description.template#template-example"
+    }
+  }
+}
