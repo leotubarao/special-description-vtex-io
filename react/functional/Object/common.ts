@@ -1,0 +1,4 @@
+export const $isObject = <T = object>(value: T) =>
+  value && typeof value === 'object'
+export const $isEmpty = <T extends object>(value: T) =>
+  $isObject(value) && !Object.keys(value).length
